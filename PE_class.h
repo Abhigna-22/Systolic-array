@@ -11,7 +11,7 @@ class Proc_ele{
     element_t stored_row_r;
     element_t stored_col_r;
     public:
-        //multiply function
+        //multiply function Doubtful is it creates two registers in the wire and PE class
     void PE(element_t       din_row, 
             element_t       din_col, 
             ac_int<1,false> read_ctrl, 
